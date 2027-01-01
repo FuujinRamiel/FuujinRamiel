@@ -15,7 +15,6 @@
     <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=313qj5rsbp6wevdnn6xhc6qzdf44" width="400" alt="Spotify Recently Played">
   </a>
 </p>
-> * ↻ㅤㅤ⊲ㅤㅤⅡㅤㅤ⊳ㅤㅤ↺ㅤ
 
 ------
 #### I'm currently learning:
