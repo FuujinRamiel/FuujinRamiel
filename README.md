@@ -11,9 +11,10 @@
 
 ## Spotify Music :
 <p align="center">
-  <a href="https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr?si=VXOwT7OsRbindHW3Rg9emg" target="_blank"><img src="https://now-playing-on-spotify.vercel.app/api/spotify" alt="Spotify Now Playing" width="350"/></a></p>
-
-> * 00:00 ━❍──────── 12:27 
+  <a href="https://open.spotify.com/user/YOUR_SPOTIFY_USER_ID">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_SPOTIFY_USER_ID&theme=tokyonight&count=3&width=400&radius=12&art=1&now_playing=1" width="400" alt="Spotify Recently Played">
+  </a>
+</p>
 > * ↻ㅤㅤ⊲ㅤㅤⅡㅤㅤ⊳ㅤㅤ↺ㅤ
 
 ------
