@@ -12,7 +12,7 @@
 ## Spotify Music :
 <p align="center">
   <a href="https://open.spotify.com/user/YOUR_SPOTIFY_USER_ID">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_SPOTIFY_USER_ID&theme=tokyonight&count=3&width=400&radius=12&art=1&now_playing=1" width="400" alt="Spotify Recently Played">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=313qj5rsbp6wevdnn6xhc6qzdf44" width="400" alt="Spotify Recently Played">
   </a>
 </p>
 > * ↻ㅤㅤ⊲ㅤㅤⅡㅤㅤ⊳ㅤㅤ↺ㅤ
