@@ -41,9 +41,12 @@ fun main() {
 ---------
 
 ## ```Status 🐾```
+## Discord Activity 🎮
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FuujinRamiel&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FuujinRamiel&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Top Languages">
+  <a href="https://discord.com/users/1181148130239066155">
+    <img src="https://discord-pulse-lian.vercel.app/api/1181148130239066155?theme=retro&mode=dark&width=500&animated=true" width="100%" />
+  </a>
 </p>
 
 ## My istri💖
